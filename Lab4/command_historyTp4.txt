@@ -1,0 +1,632 @@
+    1  sudo apt ungrade
+    2  sudo apt upgrade
+    3  mkdir tp1
+    4  rmdir tp1
+    5  scp -r lab2/ rathpisy@192.168.21.87:/home/git-eng-dalin
+    6  scp -r lab3/ rathpisy@192.168.21.87:/home/git-eng-dalin
+    7  scp -r lab3/ gic-eng-dalin@192.168.21.87:/home/gic-eng-dalin
+    8  mkdir lab2
+    9  cd lab2
+   10  mkdir ex1
+   11  cd ex1
+   12  mkdir network
+   13  cd network
+   14  touch interfaces
+   15  cd ../
+   16  mkdir systemd
+   17  cd systemd
+   18  touch resolved.conf
+   19  mkdir system
+   20  touch system.cont
+   21  mv system.cont
+   22  mv system.conf
+   23  rm -r system.cont
+   24  touch system.conf
+   25  mkdir user
+   26  touch user.conf
+   27  tree
+   28  cd ../
+   29  tree
+   30  tee
+   31  mkdir lab2
+   32  cd lab2
+   33  tree
+   34  tree .
+   35  mkdir lab3
+   36  cd lab3
+   37  mkdir CopyingFolder
+   38  cd CopyingFolder
+   39  touch copied.txt
+   40  cd ../
+   41  mkdir Documents
+   42  cp copied.txt Documents
+   43  tree
+   44  sudo apt install
+   45  tree
+   46  sudo apt install <dalin>
+   47  sudo apt update
+   48  sudo apt install tree
+   49  tree --version
+   50  cd lab3
+   51  tree
+   52  cp copied.txt Documents
+   53  cp copied.txt /Documents
+   54  cp copied.txt /lab3/Documents
+   55  cp CopyingFolder/copied.txt Documents/
+   56  tree
+   57  cd Documents
+   58  touch {one,two,three,four,five}.txt
+   59  tree
+   60  cd ../
+   61  cp Documents/{one,two,three,four,five}.txt CopyingFolder/
+   62  tree
+   63  mkdir Desktop
+   64  cp CopyingFolder Desktop
+   65  cp -r CopyingFolder Desktop/
+   66  tree
+   67  cd Documents
+   68  touch {one,two,three,four,five}_document.txt
+   69  echo "1" > one_document.txt
+   70  echo "2" > two_document.txt
+   71  echo "3" > three_document.txt
+   72  echo "4" > four_document.txt
+   73  echo "5" > five_document.txt
+   74  tree
+   75  sudo apt install rename
+   76  mv one_documents.txt un_document.txt
+   77  mv five_document.txt document_cinq.txt
+   78  mv four_document.txt document_quatre.txt
+   79  mv three_document.txt document_trois.txt
+   80  mv one_document.txt document_un.txt
+   81  mv two_document.txt document_deux.txt
+   82  tree
+   83  cd ../
+   84  mkdir MoveFolder
+   85  tree
+   86  mv Doucments/*.txt/* MoveFolder/
+   87  mv Doucments/*.txt/*MoveFolder/
+   88  mv Doucments/*.txt *MoveFolder/
+   89  mv Doucments/.*txt *MoveFolder/
+   90  mv Documents/.*.txt MoveFolder/
+   91  mv Documents/*.txt MoveFolder/
+   92  tree
+   93  cd Desktop
+   94  mkdir FrenchFolder
+   95  cd ../
+   96  mv MoveFolder/*.txt FrenchFolder/
+   97  mv MoveFolder/*.txt Desktop/FrenchFolder/
+   98  tree
+   99  cd home
+  100  cd
+  101  rm Desktop/FrenchFolder/document_deux.txt
+  102  rm lab3/Desktop/FrenchFolder/document_deux.txt
+  103  rm lab3/Documents
+  104  cd lab3/Documents
+  105  mkdir EmptyFolder
+  106  cd EmptyFolder
+  107  touch deletefile.txt
+  108  mkdir DeleteFolder
+  109  rm -r DeleteFolder
+  110  cd ../
+  111  rm -r EmptyFolder
+  112  tree
+  113  cd ../
+  114  tree
+  115  cd Desktop/FrenchFolder
+  116  rm *.txt
+  117  cd ../../
+  118  tree
+  119  cd
+  120  history >~/lab3/wildcardex1_command_history.txt
+  121  cat ~/lab3/wildcardex1_command_history.txt
+  122  mkdir class_activity1
+  123  cd class_activity1
+  124  ls
+  125  ls syscall1 syscall1.c
+  126  ./syscall1
+  127  gcc syscall1.c -o syscall1
+  128  sudo apt install gcc
+  129  cd class_activity1
+  130  gcc syscall1.c -o syscall1
+  131  ./syscall1
+  132  gcc syscall1.c -o syscall1
+  133  ls 
+  134  ls syscall1.c -o syscall1
+  135  gcc syscall1.c -o syscall1
+  136  touch syscall1.c
+  137  gcc syscall1.c -o syscall1
+  138  ./syscall1
+  139  nano syscall1.c
+  140  cd class_activity
+  141  cd class_activity1
+  142  nano syscall1.c
+  143  cd class_activity1
+  144  nana sysacll1.c
+  145  nano sysacll1.c
+  146  gcc syscall1.c -o syscall1
+  147  ./syscall1
+  148  nano sysacll1.c
+  149  gcc sysacll1.c -o syscall1
+  150  ./sysacll1
+  151  ./syscall1
+  152  touch copyfilesyscall.c
+  153  gcc copyfilesyscall.c -o copyfilesyscall
+  154  ./copyfilesyscall
+  155  nano copyfilesyscall
+  156  cd class_activity1
+  157  nano copyfilesyscall.c
+  158  gcc copyfilesyscall.c -o copyfilesyscall
+  159  ./copyfilesyscall
+  160  cat copyresult.txt
+  161  ./copyfilesyscall
+  162  echo "Hello Eng, this is a test file." > result.txt
+  163  ls
+  164  ./copyfilesyscall
+  165  cat copyresult.txt
+  166  ls -lt
+  167  cat ~/calss_activity1/sycat ~/class_activity1/syscall_history.txt
+  168  touch syscall_history.txt
+  169  cat ~/calss_activity1/sycat ~/class_activity1/syscall_history.txt
+  170  cat ~/class_activity1/syscall_history.txt
+  171  echo "This is my syscall history log." >> ~/class_activity1/syscall_history.txt
+  172  cat ~/class_activity1/syscall_history.txt
+  173  echo "gcc syscall1.c -o syscall1" >> ~/class_activity1/syscall_history.txt
+  174  echo "./syscall1" >> ~/class_activity1/syscall_history.txt
+  175  cat ~/class_activity1/syscall_history.txt
+  176  ls
+  177  gcc syscall.c -o syscall
+  178  ./syscall
+  179  nano ~/.bashrc
+  180  cd lab3
+  181  mkdir wildcard_lab
+  182  cd wildcard_lab
+  183  touch {a,b,ab,abc}.txt xyz.log data.csv
+  184  ls *.txt
+  185  ls *.log
+  186  ls ?.txt
+  187  mkdir ../backup
+  188  cp *.txt ../backup/
+  189  cp ???.* ../backup/
+  190  rm ?.txt
+  191  rm ../backup/*
+  192  touch file{1..3}.txt
+  193  touch [123]file.txt
+  194  cd ../
+  195  tree
+  196  cd wildcard_lab
+  197  mkdir ../logs
+  198  cd ../
+  199  tree
+  200  cd logs
+  201  touch log20230101.txt log20230102.txt log20230103.txt log20230104.txt log20230105.txt
+  202  ls log202301*.txt
+  203  history > ~/lab3/wildcardex3_command_history.txt
+  204  ls log202301[135]*.txt
+  205  ls
+  206  ls log2023010[135].txt
+  207  mkdir ../link_lab
+  208  cd ../link_lab
+  209  echo "This is the original file" > original.txt
+  210  ln -s original.txt symlink.txt
+  211  ln original.txt hardlink.txt
+  212  echo "Adding new content" >> original.txt
+  213  cat symlink.txt
+  214  cat harlink.txt
+  215  ln -s nonexistent.txt brokenlink.txt
+  216  ls -l
+  217  tree
+  218  mkdir lab4
+  219  cd lab4
+  220  ls -l >~/contents.txt
+  221  sort ~/contents.txt > ~/sorted.txt
+  222  tail -n 18 ~/contents.txt > ~/Documents.last10.txt
+  223  wc -w ~/contents.txt >> ~/file2.txt
+  224  head -n 15 /etc/passwd | sort -r
+  225  tail -n 9 ~/contents.txt |wc -m
+  226  find /usr/share -tyoe f -name test | wc -l
+  227  grep 'cat' /usr/share/humspell/en_US.dic
+  228  grep -v '[sawgftx]' /usr/share/hunspell/en_US.dic
+  229  grep '^[a-zA-Z]\{3\}dig' /usr/share/hunspell/en_US.dic
+  230  grep 'e\+$' /usr/share/hunspell/en_US.dic
+  231  grep -E 'egg|kay|suna' /usr/share/hunspell/en_US.dic
+  232  grep -Ec '^o\{0,1\}assi' /usr/share/hunspell/en_US.dic
+  233  find /usr/share -type f -name 'en_US.dic'
+  234  ls /usr/share/hunspell/en_US.dic
+  235  /usr/share/hunspell/en_US.dic
+  236  ls /usr/share/hunspell/en_US.dic
+  237  sudo apt update
+  238  sudo apt install hunspell-en-us
+  239  find /usr/share -type f -name 'en_US.dic'
+  240  find /usr/share -tyoe f -name test | wc -l
+  241  cd lab4
+  242  tree
+  243  cd ../lab3
+  244  tree
+  245  cat wildcardex1_command_history.txt
+  246  clear
+  247  cd
+  248  ls
+  249  cat Documents.last10.txt
+  250  clear
+  251  ls
+  252  cat sorted.txt
+  253  cd /var/log/
+  254  ls
+  255  tail
+  256  tail -n 5 desktop
+  257  tail -n 5 
+  258  clear
+  259  tail -n 5 dpkg.log
+  260  cd
+  261  cat /etc/[asswd
+  262  cat /etc/passwd
+  263  ls
+  264  cd lab3
+  265  tree
+  266  scp -r lab3 gic-eng-dalin@192.168.23.32:/home/gic-eng-dalin
+  267  cd lab2
+  268  tree
+  269  cd ../lab3/tree
+  270  cd ../lab3
+  271  tree
+  272  cd
+  273  tree lab4
+  274  ls -l >~/contents.txt
+  275  sort ~/contents.txt > ~/sorted.txt
+  276  cat content.txt
+  277  ls
+  278  cat file2.txt
+  279  cp ./Documents.last10.txt ./contents.txt ./file2.txt ./sorted.txt ./lab4/
+  280  ls
+  281  cd lab4
+  282  ls
+  283  find /usr/share -type f -name test | wc -l
+  284  tail -n 9 ~/contents.txt | wc -m
+  285  tail -n 9 ~/contents.txt
+  286  grep 'cat' en_US.dic
+  287  find /usr/share/hunspell -type f -name 'en_US.dic'
+  288  sudo apt update
+  289  sudo apt install hunspell-en-us
+  290  grep 'cat' en_US.dic
+  291  grep 'cat' /usr/share/hunspell/en_US.dic
+  292  grep -v '[sawgftx]' /usr/share/hunspell/en_US.dic
+  293  grep '^[a-zA-Z]\{3\}dig' /usr/share/hunspell/en_US.dic
+  294  grep 'e\+$' /usr/share/hunspell/en_US.dic
+  295  grep -E 'egg|kay|suna' /usr/share/hunspell/en_US.dic
+  296  grep -Ec '^o\{0,1\}assi' /usr/share/hunspell/en_US.dic
+  297  find /usr/share/myspell -type f -name 'en_US.dic'
+  298  scp -r lab4 gic-eng-dalin@192.168.23.32:/home/gic-eng-dalin
+  299  cd
+  300  scp -r lab4 gic-eng-dalin@192.168.23.32:/home/gic-eng-dalin
+  301  tree lab4
+  302  cat Documents.last10.txt
+  303  grep "401" access.log
+  304  grep "403" access.log
+  305  You should see those entries.
+  306  ✅ Summary
+  307  Empty file → nothing to grep.
+  308  No 401/403 entries → grep returns nothing.
+  309  Solution: either copy the real dataset correctly (using /mnt/d/... path in WSL) or add test entries to simulate failed logins.
+  310  awk '{print $7}' access.log | sort | uniq -c | sort -nr | head -10 >> ../analysis/attack_patterns.txt
+  311  history > ../analysis/command_history.txt
+  312  history
+  313  ls
+  314  cd ../
+  315  ls
+  316  cd ../
+  317  ls
+  318  tree
+  319  cd challenge1
+  320  tree
+  321  cd ../
+  322  mkdir challenge2
+  323  cd challenge2
+  324  cp /mnt/d/year4/OS/employees.txt lab4/challengele2
+  325  cp /path/to/provided/access.log lab4/challenge1/original_log/
+  326  cp /mnt/d/year4/OS/employees.txt lab4/challengele2/
+  327  cp /mnt/d/year4/OS/employees.txt lab4/challenge2/data/
+  328  touch data
+  329  cp /mnt/d/year4/OS/employees.txt lab4/challenge2/data/
+  330  rm data
+  331  mkdir data
+  332  cd data
+  333  cp /mnt/d/year4/OS/employees.txt lab4/challenge2/data/
+  334  cd ../
+  335  cp /mnt/d/year4/OS/employees.txt lab4/challenge2/data/
+  336  cp /mnt/d/year4/OS/employee.txt lab4/challenge2/data/
+  337  cd data
+  338  cp /mnt/d/year4/OS/employee.txt lab4/challenge2/data/
+  339  mkdir -p ~/lab4/challenge2/data
+  340  cp /mnt/d/year4/OS/employee.txt .
+  341  ls
+  342  grep "IT" lab4/challenge2/data/employees.txt > lab4/challenge2/results/task1_IT_staff.txt
+  343  cd ../
+  344  mkdir results
+  345  cd results
+  346  touch task1_IT_staff.txt
+  347  cd ../data
+  348  grep "IT" lab4/challenge2/data/employees.txt > lab4/challenge2/results/task1_IT_staff.txt
+  349  echo 'grep "IT" lab4/challenge2/sata/employees.txt > lab4/challenge2/results/task1_IT_staff.txt lab4/challenge2/commands/task1_commands.txt
+  350  echo 'grep "IT" lab4/challenge2/sata/employees.txt > lab4/challenge2/results/task1_IT_staff.txt' lab4/challenge2/commands/task1_commands.txt
+  351  cut -d' ' -f6 lab4/challenge2/data/employees.txt > lab4/challenge2/results/task2_all_emails.txt
+  352  cd ../results
+  353  touch task2_all_emails.txt
+  354  cd ../data
+  355  cut -d' ' -f6 lab4/challenge2/data/employees.txt > lab4/challenge2/results/task2_all_emails.txt
+  356  echo 'cut -d" " -f6 lab4/challenge2/data/employees.txt > lab4/challenge2/results/task2_all_emails.txt' > lab4/challenge2/commands/task2_commands.txt
+  357  cd ../
+  358  ls
+  359  mkdir commands
+  360  cd commands
+  361  touch task2_commands.txt
+  362  cd ../data
+  363  echo 'cut -d" " -f6 lab4/challenge2/data/employees.txt > lab4/challenge2/results/task2_all_emails.txt' > lab4/challenge2/commands/task2_commands.txt
+  364  echo 'cut -d" " -f6 lab4/challenge2/data/employees.txt > lab4/challenge2/results/task2_all_emails.txt' > ~/lab4/challenge2/commands/task2_commands.txt
+  365  cd ../commands
+  366  touch task1_commands.txt
+  367  cd ../data
+  368  echo 'grep "IT" lab4/challenge2/sata/employees.txt > lab4/challenge2/results/task1_IT_staff.txt lab4/challenge2/commands/task1_commands.txt
+  369  echo 'grep "IT" ../data/employees.txt > ../results/task1_IT_staff.txt' > ../commands/task1_commands.txt
+  370  cut -d '' -f6 lab4/challenge2/data/employee.txt | grep "^j" > lab4/challenge2/results/task3_j_emails.txt
+  371  cd ../results
+  372  touch task3_j_emails.txt
+  373  cd ../data
+  374  cut -d '' -f6 lab4/challenge2/data/employee.txt | grep "^j" > lab4/challenge2/results/task3_j_emails.txt
+  375  cd ../commands
+  376  touch task3_commands.txt
+  377  cd ../data
+  378  ls
+  379  cut -d' ' -f6 employees.txt | grep "^j" > ../results/task3_j_emails.txt
+  380  cut -d' ' -f6 employee.txt | grep "^j" > ../results/task3_j_emails.txt
+  381  echo 'cut -d" " -f6 lab4/challenge2/data/employees.txt | grep "^j" > lab4/challenge2/results/task3_j_emails.txt' > lab4/challenge2/commands/task3_commands.txt
+  382  echo 'cut -d" " -f6 lab4/challenge2/data/employee.txt | grep "^j" > lab4/challenge2/results/task3_j_emails.txt' > lab4/challenge2/commands/task3_commands.txt
+  383   | grep "^j" > ../results/task3_j_emails.txt' > ../commands/task3_commands.txt
+  384  cd ../results
+  385  touch task4_HR_names.txt
+  386  cd ../commands
+  387  touch task4_commands.txt
+  388  cd ../data
+  389  grep "HR" lab4/challenge2/data/employees.txt | cut -d' ' -f2-3 > lab4/challenge2/results/task4_HR_names.txt
+  390  grep "HR" lab4/challenge2/data/employee.txt | cut -d' ' -f2-3 > lab4/challenge2/results/task4_HR_names.txt
+  391  grep "HR" employee.txt | cut -d' ' -f2-3 > ../results/task4_HR_names.txt
+  392  echo 'grep "HR" ../data/employee.txt | cut -d" " -f2-3 > ../results/task4_HR_names.txt' > ../commands/task4_commands.txt
+  393  cd ../
+  394  tree
+  395  cd ../challenge1
+  396  tree
+  397  cd ../challenge2
+  398  history > conmmands_history_challenge2.txt
+  399  cat aonmmands_history_challenge2.txt
+  400  ls
+  401  cat conmmands_history_challenge2.txt
+  402  echo '192.168.1.11 - - [26/Nov/2025:10:16:10 +0000] "POST /login HTTP/1.1" 401 512 "-" "python-requests/2.25.1"' >> access.log
+  403  echo '192.168.1.12 - - [26/Nov/2025:10:17:45 +0000] "GET /admin HTTP/1.1" 403 256 "-" "curl/7.68.0"' >> access.log
+  404  Now re-run:
+  405  bash
+  406  grep "401" access.log
+  407  grep "403" access.log
+  408  If your log format is Apache/Nginx combined, the status code usually appears after the request method, e.g.:
+  409  Code
+  410  192.168.1.11 - - [26/Nov/2025:10:16:10 +0000] "POST /login HTTP/1.1" 401 512 "-" "python-requests/2.25.1"
+  411  🔍 Step 3: Generate test entries (if file is empty)
+  412  If you don’t have real logs yet, add a few lines manually so your commands produce results:
+  413  bash
+  414  wc -l access.log
+  415  head -n 5 access.log
+  416  tail -n 5 access.log
+  417  If wc -l shows 0, the file is empty → you need to copy or generate real log data.
+  418  If it shows >0 lines, check whether any contain 401 or 403.
+  419  🔍 Step 2: Search more flexibly
+  420  Sometimes the status code isn’t surrounded by spaces. Try:
+  421  bash
+  422  ls ~/lab4/challenge1/original_log/
+  423  You should see access.log there once copied correctly.
+  424  👉 Eng, since you’re working in WSL (dalin@DESKTOP-... prompt), Option 1 is the right fix: cp /mnt/d/year4/OS/access.log ~/lab4/challenge1/original_log/
+  425  Do you want me to also show you how to run a quick tree command after copying, so you can confirm the folder structure matches your lab requirements?
+  426  grep " 401 " access.log > failed_401.log nothing display
+  427  Right — if your grep " 401 " access.log command produces no output, that simply means there are no lines in your current access.log containing the string 401. In other words, your log file doesn’t have any failed login attempts yet.
+  428  Here’s how you can troubleshoot and move forward:
+  429  🔍 Step 1: Verify the log file has content
+  430  bash
+  431  cp ~/access.log ~/lab4/challenge1/original_log/
+  432  ✅ Option 3: If you’re in PowerShell or CMD (Windows shell)
+  433  Use Windows copy syntax instead of cp:
+  434  powershell
+  435  copy D:\year4\OS\access.log C:\Users\<YourUser>\lab4\challenge1\original_log⚡ Quick check:
+  436  bash
+  437  cp /mnt/d/year4/OS/access.log ~/lab4/challenge1/original_log/
+  438  ✅ Option 2: If you’re in pure Linux (no WSL)
+  439  You can’t directly access D:\. You’d need to copy the file from Windows into your Linux home directory first. For example:
+  440  Copy access.log into your WSL home folder using File Explorer drag‑and‑drop or explorer.exe . from WSL.
+  441  Then run:
+  442  bash
+  443  wc -l access.log
+  444  head -n 5 access.log
+  445  tail -n 5 access.log
+  446  Now you’ll see:
+  447  Line count > 0
+  448  First/last entries with timestamps
+  449  You can proceed with Task 2–4.
+  450  ✅ Key point: Your analysis files (task1_basic_stat.txt, etc.) will be empty or trivial until you have real log data. Once you add entries, the commands I gave earlier will produce meaningful results.
+  451  Would you like me to generate a realistic sample access.log with ~50 entries (mixed normal traffic + failed logins + suspicious probes), so you can immediately practice the analysis workflow without waiting for your instructor’s dataset?
+  452  cp D:\year4\OS\access.log lab4/challenge1/original_log/ cp: cannot stat 'D:year4OSaccess.log': No such file or directory dalin@DESKTOP-23R2IJU:~/lab4/challenge1/original_log$
+  453  Ah, I see what happened 👀 — you’re mixing Windows-style paths (D:\year4\OS\access.log) with Linux/WSL commands (cp). That’s why cp says cannot stat — it doesn’t understand the Windows drive letter format.
+  454  Here’s how you can fix it depending on your environment:
+  455  ✅ Option 1: If you’re inside WSL (Linux on Windows)
+  456  Windows drives are mounted under /mnt/. So your D: drive is accessible at /mnt/d/.
+  457  bash
+  458  echo '192.168.1.10 - - [26/Nov/2025:10:15:32 +0000] "GET /index.html HTTP/1.1" 200 1024 "-" "Mozilla/5.0"' >> access.log
+  459  echo '192.168.1.11 - - [26/Nov/2025:10:16:10 +0000] "POST /login HTTP/1.1" 401 512 "-" "python-requests/2.25.1"' >> access.log
+  460  echo '192.168.1.12 - - [26/Nov/2025:10:17:45 +0000] "GET /admin HTTP/1.1" 403 256 "-" "curl/7.68.0"' >> access.log
+  461  🛠️ Step 3: Re-run inspection
+  462  bash
+  463  cp /path/to/provided/access.log lab4/challenge1/original_log/
+  464  If not, you can generate a few dummy entries for practice:
+  465  bash
+  466  cd lab4/challenge1/original_log/
+  467  ls -l
+  468  wc -l access.log
+  469  If wc -l shows 0, the file is empty.
+  470  🛠️ Step 2: Add sample log entries
+  471  If your lab instructor provided a dataset, copy it in:
+  472  bash
+  473  cd lab4/challenge1/original_log/
+  474  ls -l
+  475  wc -l *.log
+  476  head -n 5 access.log
+  477  tail -n 5 access.log
+  478  echo "Log files: 1 (access.log)" > ../analysis/task1_basic_stat.txt
+  479  echo "Total entries: $(wc -l < access.log)" >> ../analysis/task1_basic_stat.txt
+  480  echo "Time range: $(head -n1 access.log | awk '{print $4,$5}') to $(tail -n1 access.log | awk '{print $4,$5}')" >> ../analysis/task1_basic_stat.txt
+  481  grep " 401 " access.log > failed_401.log
+  482  grep " 403 " access.log > failed_403.log
+  483  grep " 401 " access.log | awk '{print $1}' | sort | uniq -c | sort -nr > ../analysis/task2_failed_logins.txt
+  484  grep " 403 " access.log | awk '{print $1}' | sort | uniq -c | sort -nr >> ../analysis/task2_failed_logins.txt
+  485  grep -Ei "bot|scan|exploit|curl|wget" access.log > suspicious_agents.log
+  486  grep -E "/wp-admin|/admin|/\.git" access.log > suspicious_paths.log
+  487  grep "\?cmd=" access.log > suspicious_queries.log
+  488  cat suspicious_agents.log suspicious_paths.log suspicious_queries.log > ../analysis/suspicious_activity.txt
+  489  awk '{print $1}' access.log | sort | uniq -c | sort -nr | head -5 > ../analysis/attack_patterns.txt
+  490  awk '{print $4}' access.log | cut -d: -f2 | sort | uniq -c | sort -nr >> ../analysis/attack_patterns.txt
+  491  awk '{print $7}' access.log | sort | uniq -c | sort -nr | head -10 >> ../analysis/attack_patterns.txt
+  492  👉 Eng, since you’re preparing this for lab submission, I’d recommend you also run tree lab4/challenge1/ at the end to show the folder structure with the four analysis files.
+  493  Would you like me to also show you how to combine all outputs into a single summary report (like a forensic investigator’s executive summary), so you can present it more professionally in class?
+  494  # Check how many log files exist ls -l .I just create file and it empty .
+  495  Got it 👍 — since you just created the file and it’s empty, your inspection step will naturally show 0 lines and no meaningful entries yet. That’s perfectly fine — it just means you need to populate access.log with sample log data before continuing the analysis tasks.
+  496  Here’s how you can handle this situation:
+  497  🛠️ Step 1: Verify the file
+  498  bash
+  499  cd lab4
+  500  ls
+  501  mkdir challenge1
+  502  cd challenge1
+  503  mkdir original_log
+  504  cd original_log
+  505  ls -l
+  506  wc -l access.log
+  507  cp D:\year4\OS\access.log lab4/challenge1/original_log/
+  508  cp /mnt/d/year4/OS/access.log ~/lab4/challenge1/original_log/
+  509  ls
+  510  ls -l
+  511  wc -l *.long
+  512  head -n 5 access.log
+  513  tail -n access.log
+  514  echo "Log file: 1(access.log)" > 
+  515  echo "Log file: 1(access.log)"
+  516  echo "Log files: 1 (access.log)" > ../analysis/task1_basic_stat.txt
+  517  ls
+  518  cd ..
+  519  mkdir analysis
+  520  cd analysis
+  521  touch task1_basic_stat.txt
+  522  cd ../original_log
+  523  echo "Log files: 1 (access.log)" > ../analysis/task1_basic_stat.txt
+  524  echo "Total entries: $(wc -l < access.log)" >> ../analysis.task1_basic_stat.txt
+  525  echo "Time range: $(head -n1 access.log | awk '{print $4,$5}') to $(tail -n1 access.log | awk '{print $4,$5}')" >> ../analysis/task1_basic_stat.txt
+  526  cat "Time range: $(head -n1 access.log | awk '{print $4,$5}') to $(tail -n1 access.log | awk '{print $4,$5}')" >> ../analysis/task1_basic_stat.txt
+  527  grep " 401 " access.log > failed_401.log
+  528  grep " 403 " access.log > failed_403.log
+  529  grep " 401 " access.log | awk '{print $1} | sort | uniq -c | sort -nr > ../analysis/tak2_failed_logins.txt
+  530  cd ..
+  531  cd analysis
+  532  touch task2_failed_logins.txt
+  533  cd ../original_log
+  534  grep " 401 " access.log | awk '{print $1} | sort | uniq -c | sort -nr > ../analysis/task2_failed_logins.txt
+  535  grep " 401 " access.log | awk '{print $1}' | sort | uniq -c | sort -nr > ../analysis/task2_failed_logins.txt
+  536  grep " 401 " access.log | awk '{print $1}' | sort | uniq -c | sort -nr > ../analysis/task2_failed_logins.txt
+  537  grep " 403 " access.log | awk '{print $1}' | sort | uniq -c | sort -nr >> ../analysis/task2_failed_logins.txt
+  538  grep -Ei "bot|scan|exploit|curl|wget" access.log > suspicious_agents.log
+  539  grep -E "/wp-admin|/admin/\.git" access.log > suspicious_paths.log
+  540  grep "\?cmd=" access.log > suspicious_queries.log
+  541  cat suspicious_agents.log suspicious_paths.log suspicious_queries.log
+  542  awk '{print $1}' access.log | sort | uniq -c | sort -nr | head -5 > ../analysis/attack_patterns.txt
+  543  awk '{print $4}' access.log | cut -d: -f2 | sort | uniq -c | sort -nr >> ../analysis/attack_patterns.txt
+  544  awk '{print $7}' access.log | sort | uniq -c | sort -nr | head -10 >> ../analysis/attack_patterns.txt
+  545  📑 Expected Output Files
+  546  analysis/task1_basic_stat.txt → Basic log metrics
+  547  analysis/task2_failed_logins.txt → Authentication failures
+  548  analysis/suspicious_activity.txt → Malicious patterns
+  549  analysis/attack_patterns.txt → Behavioral analysis
+  550  🖥️ Command History (sample)
+  551  bash
+  552  cd lab4
+  553  tree
+  554  ls -l
+  555  ls -l ~ > ~/lab4/contents.txt
+  556  cd ../lab3
+  557  cd
+  558  ls
+  559  mkdir class_cativeity3
+  560  rm class_activity3 from class_cativeity3
+  561  mv class_cativeity3
+  562  ls
+  563  mkdir class_activity3
+  564  cd class_activity3
+  565  mkdir SHM-IPC
+  566  cd SHM-IPC
+  567  nano shm-producer.c
+  568  nano shm-consumer.c
+  569  gcc -o shm-producer shm-producer.c
+  570  gcc -o shm-consumer.c
+  571  gcc -o shm-consumer shm-consumer.c
+  572  ./shm-producer
+  573  ./shm-consumer > result-shm-ipc.txt
+  574  ./shm-producer
+  575  ./shm-consumer > result-shm-ipc.txt
+  576  nano shm-producer.c
+  577  nano shm-consumer.c
+  578  ./shm-producer
+  579  gcc -o shm-producer shm-producer.c
+  580  gcc -o shm-consumer shm-consumer.c
+  581  ./shm-producer
+  582  ./shm-consumer > result-shm-ipc.txt
+  583  tree
+  584  cd ../
+  585  mkdir MQ-IPC
+  586  cd MQ-IPC
+  587  nano sender.c
+  588  nano receiver.c
+  589  gcc -o sender sender.c
+  590  nano common.h
+  591  gcc -o sender sender.c
+  592  gcc -o receiver receiver.c
+  593  ./sender
+  594  ./receiver > result-mq-ipc.txt
+  595  tree
+  596  cd
+  597  cd class_activity3
+  598  tree
+  599  cat result-mq-ipc.txt
+  600  cd
+  601  ls
+  602  rm Documents.last10.txt contents.txt file2.txt sorted.txt
+  603  ls
+  604  rm class_cativeity3
+  605  rm -r class_cativeity3
+  606  ls
+  607  cd class_activity3/MQ-IPC
+  608  cat result-mq-ipc.txt
+  609  cat receiver
+  610  clear
+  611  cd
+  612  ls
+  613  cd lab4
+  614  tree
+  615  cd 
+  616  mkdir Lab4
+  617  cd Lab4
+  618  ls -l > ~/Lab4/contents.txt
+  619  sort contents.txt >> contents-sorted.txt
+  620  tail/etc/passwd >
+  621  tail/etc/passwd > ~/Lab4/Documents/newfile.txt
+  622  mkdir Documents
+  623  cd Documents
+  624  touch newfile.txt
+  625  cd ..
+  626  tail/etc/passwd > ~/Lab4/Documents/newfile.txt
+  627  tail /etc/passwd > ~/Lab4/Documents/newfile.txt
+  628  wc -w < contents.txt >> ~/Lab4/file2.txt
+  629  head -n 5 /etc/passwd | sort -r
+  630  tail -n 9 contents.txt | wc -m
+  631  find /usr/share -name test
+  632  history > command_historyTp4.txt

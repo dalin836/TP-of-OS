@@ -1,0 +1,203 @@
+    1  sudo apt ungrade
+    2  sudo apt upgrade
+    3  mkdir tp1
+    4  rmdir tp1
+    5  scp -r lab2/ rathpisy@192.168.21.87:/home/git-eng-dalin
+    6  scp -r lab3/ rathpisy@192.168.21.87:/home/git-eng-dalin
+    7  scp -r lab3/ gic-eng-dalin@192.168.21.87:/home/gic-eng-dalin
+    8  mkdir lab2
+    9  cd lab2
+   10  mkdir ex1
+   11  cd ex1
+   12  mkdir network
+   13  cd network
+   14  touch interfaces
+   15  cd ../
+   16  mkdir systemd
+   17  cd systemd
+   18  touch resolved.conf
+   19  mkdir system
+   20  touch system.cont
+   21  mv system.cont
+   22  mv system.conf
+   23  rm -r system.cont
+   24  touch system.conf
+   25  mkdir user
+   26  touch user.conf
+   27  tree
+   28  cd ../
+   29  tree
+   30  tee
+   31  mkdir lab2
+   32  cd lab2
+   33  tree
+   34  tree .
+   35  mkdir lab3
+   36  cd lab3
+   37  mkdir CopyingFolder
+   38  cd CopyingFolder
+   39  touch copied.txt
+   40  cd ../
+   41  mkdir Documents
+   42  cp copied.txt Documents
+   43  tree
+   44  sudo apt install
+   45  tree
+   46  sudo apt install <dalin>
+   47  sudo apt update
+   48  sudo apt install tree
+   49  tree --version
+   50  cd lab3
+   51  tree
+   52  cp copied.txt Documents
+   53  cp copied.txt /Documents
+   54  cp copied.txt /lab3/Documents
+   55  cp CopyingFolder/copied.txt Documents/
+   56  tree
+   57  cd Documents
+   58  touch {one,two,three,four,five}.txt
+   59  tree
+   60  cd ../
+   61  cp Documents/{one,two,three,four,five}.txt CopyingFolder/
+   62  tree
+   63  mkdir Desktop
+   64  cp CopyingFolder Desktop
+   65  cp -r CopyingFolder Desktop/
+   66  tree
+   67  cd Documents
+   68  touch {one,two,three,four,five}_document.txt
+   69  echo "1" > one_document.txt
+   70  echo "2" > two_document.txt
+   71  echo "3" > three_document.txt
+   72  echo "4" > four_document.txt
+   73  echo "5" > five_document.txt
+   74  tree
+   75  sudo apt install rename
+   76  mv one_documents.txt un_document.txt
+   77  mv five_document.txt document_cinq.txt
+   78  mv four_document.txt document_quatre.txt
+   79  mv three_document.txt document_trois.txt
+   80  mv one_document.txt document_un.txt
+   81  mv two_document.txt document_deux.txt
+   82  tree
+   83  cd ../
+   84  mkdir MoveFolder
+   85  tree
+   86  mv Doucments/*.txt/* MoveFolder/
+   87  mv Doucments/*.txt/*MoveFolder/
+   88  mv Doucments/*.txt *MoveFolder/
+   89  mv Doucments/.*txt *MoveFolder/
+   90  mv Documents/.*.txt MoveFolder/
+   91  mv Documents/*.txt MoveFolder/
+   92  tree
+   93  cd Desktop
+   94  mkdir FrenchFolder
+   95  cd ../
+   96  mv MoveFolder/*.txt FrenchFolder/
+   97  mv MoveFolder/*.txt Desktop/FrenchFolder/
+   98  tree
+   99  cd home
+  100  cd
+  101  rm Desktop/FrenchFolder/document_deux.txt
+  102  rm lab3/Desktop/FrenchFolder/document_deux.txt
+  103  rm lab3/Documents
+  104  cd lab3/Documents
+  105  mkdir EmptyFolder
+  106  cd EmptyFolder
+  107  touch deletefile.txt
+  108  mkdir DeleteFolder
+  109  rm -r DeleteFolder
+  110  cd ../
+  111  rm -r EmptyFolder
+  112  tree
+  113  cd ../
+  114  tree
+  115  cd Desktop/FrenchFolder
+  116  rm *.txt
+  117  cd ../../
+  118  tree
+  119  cd
+  120  history >~/lab3/wildcardex1_command_history.txt
+  121  cat ~/lab3/wildcardex1_command_history.txt
+  122  mkdir class_activity1
+  123  cd class_activity1
+  124  ls
+  125  ls syscall1 syscall1.c
+  126  ./syscall1
+  127  gcc syscall1.c -o syscall1
+  128  sudo apt install gcc
+  129  cd class_activity1
+  130  gcc syscall1.c -o syscall1
+  131  ./syscall1
+  132  gcc syscall1.c -o syscall1
+  133  ls 
+  134  ls syscall1.c -o syscall1
+  135  gcc syscall1.c -o syscall1
+  136  touch syscall1.c
+  137  gcc syscall1.c -o syscall1
+  138  ./syscall1
+  139  nano syscall1.c
+  140  cd class_activity
+  141  cd class_activity1
+  142  nano syscall1.c
+  143  cd class_activity1
+  144  nana sysacll1.c
+  145  nano sysacll1.c
+  146  gcc syscall1.c -o syscall1
+  147  ./syscall1
+  148  nano sysacll1.c
+  149  gcc sysacll1.c -o syscall1
+  150  ./sysacll1
+  151  ./syscall1
+  152  touch copyfilesyscall.c
+  153  gcc copyfilesyscall.c -o copyfilesyscall
+  154  ./copyfilesyscall
+  155  nano copyfilesyscall
+  156  cd class_activity1
+  157  nano copyfilesyscall.c
+  158  gcc copyfilesyscall.c -o copyfilesyscall
+  159  ./copyfilesyscall
+  160  cat copyresult.txt
+  161  ./copyfilesyscall
+  162  echo "Hello Eng, this is a test file." > result.txt
+  163  ls
+  164  ./copyfilesyscall
+  165  cat copyresult.txt
+  166  ls -lt
+  167  cat ~/calss_activity1/sycat ~/class_activity1/syscall_history.txt
+  168  touch syscall_history.txt
+  169  cat ~/calss_activity1/sycat ~/class_activity1/syscall_history.txt
+  170  cat ~/class_activity1/syscall_history.txt
+  171  echo "This is my syscall history log." >> ~/class_activity1/syscall_history.txt
+  172  cat ~/class_activity1/syscall_history.txt
+  173  echo "gcc syscall1.c -o syscall1" >> ~/class_activity1/syscall_history.txt
+  174  echo "./syscall1" >> ~/class_activity1/syscall_history.txt
+  175  cat ~/class_activity1/syscall_history.txt
+  176  ls
+  177  gcc syscall.c -o syscall
+  178  ./syscall
+  179  nano ~/.bashrc
+  180  cd lab3
+  181  mkdir wildcard_lab
+  182  cd wildcard_lab
+  183  touch {a,b,ab,abc}.txt xyz.log data.csv
+  184  ls *.txt
+  185  ls *.log
+  186  ls ?.txt
+  187  mkdir ../backup
+  188  cp *.txt ../backup/
+  189  cp ???.* ../backup/
+  190  rm ?.txt
+  191  rm ../backup/*
+  192  touch file{1..3}.txt
+  193  touch [123]file.txt
+  194  cd ../
+  195  tree
+  196  cd wildcard_lab
+  197  mkdir ../logs
+  198  cd ../
+  199  tree
+  200  cd logs
+  201  touch log20230101.txt log20230102.txt log20230103.txt log20230104.txt log20230105.txt
+  202  ls log202301*.txt
+  203  history > ~/lab3/wildcardex3_command_history.txt
