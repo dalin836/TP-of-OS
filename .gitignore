@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Sensitive directories
+.ssh/
+.aws/
+.config/
+.cache/
+.local/
+
+# Sensitive files
+*/.env
+*/config.json
+*/secrets.*
+*.key
+*.pem
+
+# Logs and temp files
+*.log
+*.tmp
